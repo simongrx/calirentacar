@@ -1,0 +1,24 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.local
+
+# Project context files (kept local)
+CLAUDE.md
+spec.md
+
+# Stray/unused asset (16MB unreferenced video)
+public/cars/0709.mp4
